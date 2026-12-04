@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hafiy's Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/Logo/greninjalogo.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <header>
+        <audio controls autoplay>
+          <source src="audio/Fake Plastic Trees.mp3" type="audio/mp3">
+        </audio>
+          <nav>
+              <ul>
+                <li><a href="index.html" class="navhighlight">Home</a></li>
+                <li><a href="biodata.html">Biodata</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="family.html">Family</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="pokemon.html">Pokemon</a></li>
+              </ul>
+          </nav>
+          <div>
+            <button type="button" id="myBtn">Show time</button>
+        </div>
+    </header>
+
+    <main>
+      <div class="intro">
+        <div>
+          <h2>Hallo, I'm <b><em>Hafiy</em></b></h2>
+          <p>I love <strong>Programming</strong> and <strong>Pokemon,</strong> feel free to checkout my personal website :)</p>
+        </div>
+
+      </div>
+      <div class="introCard">
+        <a class="card" href="biodata.html">
+          <img class="icon" src="images/icon/user.png" alt="icon biodata">
+          <h3>Biodata</h3>
+        </a>
+        <a class="card" href="education.html">
+          <img class="icon" src="images/icon/education.png" alt="education icon">
+          <h3>Education</h3>
+        </a>
+        <a class="card" href="experience.html">
+          <img class="icon" src="images/icon/experience.png" alt="experience icon">
+          <h3>Experience</h3>
+        </a>
+        <a class="card" href="family.html">
+          <img class="icon" src="images/icon/family.png" alt="family icon">
+          <h3>Family</h3>
+        </a>
+        <a class="card" href="gallery.html">
+          <img class="icon" src="images/icon/gallery.png" alt="gallery icon">
+          <h3>Gallery</h3>
+        </a>
+        <a class="card" href="pokemon.html">
+          <img class="icon" src="images/icon/pokemon.png" alt="pokemon icon">
+          <h3>Pokemon</h3>
+        </a>
+      </div>
+
+    </main>
+
+    <script>
+      document.getElementById("myBtn").addEventListener("click", function () {
+        alert("The time now is " + new Date().toLocaleString("en-MY"));
+      });
+    </script>
+    <footer>
+        <h2>Made purely by one and only <strong>Hafiy</strong></h2>
+    </footer>
+</body>
+</html>
