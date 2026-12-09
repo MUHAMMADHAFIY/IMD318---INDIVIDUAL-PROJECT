@@ -330,10 +330,6 @@ footer strong {
     border-bottom: 1px solid var(--lightpeach);
 }
 
-.learned ul {
-    list-style-type: lower-roman;
-    margin-left: 50px;
-}
 
 .learned li {
     padding: 12px 10px;
@@ -352,6 +348,11 @@ footer strong {
 
 .learned li:last-child {
     border-bottom: none;
+}
+
+.learned-list li::marker {
+    content: " ➜  ";
+    color: var(--terracotta);
 }
 
 /* EDUCATIONNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN */
